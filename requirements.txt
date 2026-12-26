@@ -1,0 +1,5 @@
+tensorflow-cpu==X.Y.Z
+streamlit
+opencv-python-headless
+numpy
+reportlab
