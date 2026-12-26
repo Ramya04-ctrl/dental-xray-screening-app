@@ -1,4 +1,4 @@
-tensorflow-cpu==X.Y.Z
+tensorflow-cpu==
 streamlit
 opencv-python-headless
 numpy
